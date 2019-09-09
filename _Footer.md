@@ -1,0 +1,1 @@
+[Support Chat](https://t.me/MPSupportChat) | [Knowledge Base](https://supportcentral-madebythepins.freshdesk.com)
