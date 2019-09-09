@@ -1,0 +1,11 @@
+----
+Welcome to the RecapTime-TelegramBot wiki!<br>
+<br>
+You can help us improve this documentation by editing it. It's okay to use Markdown, but we recommend to know how to use the MediaWiki formatting.
+----
+
+== Table of Contents ==
+* [[The Basics|The Basics]]
+* [[Getting Started with Python|Python 101]]
+* [[FAQ|FAQs]]
+* [[Deployment Guide|Deployment Guide for Beginners]]
